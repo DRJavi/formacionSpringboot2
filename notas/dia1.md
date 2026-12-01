@@ -634,7 +634,7 @@ Otras ofrecen funcionalidad adicionales.
     HAY LOGICA ADICIONAL que Spring ejecutará como parte del FLUJO de la app que estamos montando.
 
 
-HAy muchas:
+Hay muchas:
   @Repository   Indica que esta clase es un componente de acceso a datos. Spring la detecta y la trata de manera especial para manejar excepciones de persistencia.
   @Controller   Indica que esta clase es un controlador en una aplicación web. Spring la detecta y la trata de manera especial para manejar solicitudes HTTP y devolver vistas.
   @Advice
